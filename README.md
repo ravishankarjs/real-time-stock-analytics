@@ -10,6 +10,7 @@ A production-ready streaming analytics system that ingests live stock market dat
 ## 🎯 Project Overview
 
 This project demonstrates enterprise-grade data engineering practices with a focus on:
+
 - **Real-time data streaming** with Redis Streams
 - **Technical analysis** with 10+ financial indicators
 - **Interactive visualization** with Streamlit
@@ -24,7 +25,7 @@ This project demonstrates enterprise-grade data engineering practices with a foc
 🔄 **Fault Tolerance**: Automatic retry logic and error recovery  
 💾 **Dual Storage**: Redis for caching, SQLite for historical data  
 📈 **Multiple Stocks**: Track 5+ stocks simultaneously  
-🔍 **Analytics**: Price volatility, momentum, trading signals  
+🔍 **Analytics**: Price volatility, momentum, trading signals
 
 ## 🏗️ Architecture
 
@@ -69,17 +70,17 @@ This project demonstrates enterprise-grade data engineering practices with a foc
 
 ## 📋 Technology Stack
 
-| Component | Technology | Purpose |
-|-----------|-----------|---------|
-| **Language** | Python 3.9+ | Core development |
-| **Message Queue** | Redis Streams | Data streaming |
-| **Database** | SQLite | Historical storage |
-| **Cache** | Redis | Real-time data |
-| **Dashboard** | Streamlit | Web visualization |
-| **Charts** | Plotly | Interactive graphs |
-| **Data Source** | yfinance | Stock market API |
-| **Analytics** | Pandas, NumPy | Data processing |
-| **Logging** | Loguru | Structured logging |
+| Component         | Technology    | Purpose            |
+| ----------------- | ------------- | ------------------ |
+| **Language**      | Python 3.9+   | Core development   |
+| **Message Queue** | Redis Streams | Data streaming     |
+| **Database**      | SQLite        | Historical storage |
+| **Cache**         | Redis         | Real-time data     |
+| **Dashboard**     | Streamlit     | Web visualization  |
+| **Charts**        | Plotly        | Interactive graphs |
+| **Data Source**   | yfinance      | Stock market API   |
+| **Analytics**     | Pandas, NumPy | Data processing    |
+| **Logging**       | Loguru        | Structured logging |
 
 ## 🚀 Quick Start
 
@@ -93,18 +94,21 @@ This project demonstrates enterprise-grade data engineering practices with a foc
 ### Installation
 
 1. **Clone the repository**
+
 ```bash
 git clone https://github.com/yourusername/real-time-stock-analytics.git
 cd real-time-stock-analytics
 ```
 
 2. **Run setup script**
+
 ```bash
 chmod +x setup.sh
 ./setup.sh
 ```
 
 This will:
+
 - Check Python and Redis versions
 - Create virtual environment
 - Install all dependencies
@@ -113,18 +117,21 @@ This will:
 - Create necessary directories
 
 3. **Configure environment** (optional)
+
 ```bash
 cp .env.example .env
 nano .env  # Edit stocks, intervals, etc.
 ```
 
 4. **Start all services**
+
 ```bash
 chmod +x run.sh
 ./run.sh
 ```
 
 This starts:
+
 - Data Producer (fetches stock data)
 - Stream Consumer (processes data)
 - Dashboard (http://localhost:8501)
@@ -152,20 +159,24 @@ streamlit run dashboard/app.py
 The system calculates the following indicators in real-time:
 
 ### Moving Averages
+
 - **SMA (5, 10, 20)**: Simple Moving Average for trend analysis
 - **EMA (12, 26)**: Exponential Moving Average for recent trends
 
 ### Momentum Indicators
+
 - **RSI (14)**: Relative Strength Index (0-100)
   - < 30: Oversold
   - > 70: Overbought
 - **Momentum (10)**: 10-period price momentum
 
 ### Volatility Indicators
+
 - **Bollinger Bands**: Upper, Middle, Lower bands
 - **Price Volatility**: Standard deviation of returns
 
 ### Trend Indicators
+
 - **MACD**: Moving Average Convergence Divergence
 - **MACD Signal**: Signal line for crossovers
 - **MACD Histogram**: Difference between MACD and signal
@@ -212,6 +223,7 @@ real-time-stock-analytics/
 ## 🎨 Dashboard Features
 
 ### Main View
+
 - **Live Status Indicator**: Green pulse when system is active
 - **Real-Time Metrics**: Current price, volume, RSI for each stock
 - **Price Charts**: Interactive line charts with moving averages
@@ -219,12 +231,14 @@ real-time-stock-analytics/
 - **Technical Indicators**: RSI and MACD charts
 
 ### Sidebar Controls
+
 - **Stock Selection**: Multi-select dropdown for stocks
 - **Time Range**: 1H, 6H, 24H, 7D views
 - **Indicator Toggles**: Show/hide RSI, MACD, Volume
 - **System Statistics**: Data points per stock
 
 ### Interactive Features
+
 - Auto-refresh every 2 seconds
 - Hover tooltips on charts
 - Zoom and pan capabilities
@@ -257,11 +271,13 @@ RETRY_DELAY=5
 ### Add More Stocks
 
 Edit `.env`:
+
 ```bash
 STOCKS=AAPL,GOOGL,MSFT,TSLA,AMZN,NVDA,META,NFLX
 ```
 
 Restart services:
+
 ```bash
 ./run.sh
 ```
@@ -414,10 +430,10 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 ## 👤 Author
 
-**Your Name**
-- GitHub: [@yourusername](https://github.com/yourusername)
-- LinkedIn: [Your Name](https://linkedin.com/in/yourprofile)
-- Portfolio: [yourportfolio.com](https://yourportfolio.com)
+**Ravi Shankar**
+
+- GitHub: [@ravishankarjs](https://github.com/ravishankarjs)
+- LinkedIn: [Your LinkedIn Profile](https://www.linkedin.com/in/ravi-shankar-j-s/)
 
 ## 🙏 Acknowledgments
 
@@ -429,12 +445,15 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 ## 📸 Screenshots
 
 ### Dashboard Overview
+
 ![Dashboard Overview](docs/screenshots/dashboard-overview.png)
 
 ### Price Chart with Indicators
+
 ![Price Chart](docs/screenshots/price-chart.png)
 
 ### Technical Analysis Panel
+
 ![Technical Analysis](docs/screenshots/technical-analysis.png)
 
 ---
