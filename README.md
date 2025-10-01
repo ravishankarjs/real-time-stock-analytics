@@ -433,7 +433,7 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 **Ravi Shankar**
 
 - GitHub: [@ravishankarjs](https://github.com/ravishankarjs)
-- LinkedIn: [Your LinkedIn Profile](https://www.linkedin.com/in/ravi-shankar-j-s/)
+- LinkedIn: [@Ravi Shankar J S](https://www.linkedin.com/in/ravi-shankar-j-s/)
 
 ## 🙏 Acknowledgments
 
