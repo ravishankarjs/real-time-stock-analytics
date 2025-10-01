@@ -1,0 +1,29 @@
+# Core Dependencies
+redis==5.0.1
+yfinance==0.2.32
+pandas==2.0.3
+numpy==1.24.3
+
+# Dashboard
+streamlit==1.29.0
+plotly==5.18.0
+streamlit-autorefresh==1.0.1
+
+# Data Processing
+ta==0.11.0
+python-dotenv==1.0.0
+
+# Database
+sqlalchemy==2.0.23
+
+# Utilities
+requests==2.31.0
+python-dateutil==2.8.2
+pytz==2023.3
+
+# Testing
+pytest==7.4.3
+pytest-cov==4.1.0
+
+# Logging
+loguru==0.7.2
